@@ -1,0 +1,252 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #24364b;
+}
+
+header {
+    background: #ffffff;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5edf5;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #174a7e;
+}
+
+nav a {
+    text-decoration: none;
+    color: #24364b;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #2878bd;
+}
+
+.hero {
+    min-height: 480px;
+    background: #eef6fd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #174a7e;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #52677d;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #174a7e;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Section Headings */
+section h2 {
+    font-size: 32px;
+    color: #174a7e;
+    margin-bottom: 25px;
+}
+
+/* Skills and Project Cards */
+#skills div,
+#projects div {
+    background: #ffffff;
+    padding: 22px;
+    margin: 15px 0;
+    border: 1px solid #dce8f3;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+/* Project Titles */
+#projects h3 {
+    color: #174a7e;
+    margin-bottom: 10px;
+}
+
+/* Paragraph Spacing */
+section p {
+    line-height: 1.8;
+    color: #52677d;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.intro {
+    color: #2878bd;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: 22px;
+    color: #52677d;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 480px;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-circle {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: #d5e9fa;
+    border: 8px solid white;
+    box-shadow: 0 5px 25px rgba(23,74,126,0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    font-weight: bold;
+    color: #174a7e;
+}
+
+.secondary-btn {
+    background: white;
+    color: #174a7e;
+    border: 1px solid #174a7e;
+    margin-left: 10px;
+}
+
+/* Professional Project Cards */
+
+#projects {
+    background: #f8fbff;
+}
+
+#projects div {
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #dce8f3;
+    background: white;
+    transition: 0.3s;
+}
+
+#projects div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(23,74,126,0.12);
+}
+
+#projects h3 {
+    font-size: 21px;
+    color: #174a7e;
+}
+
+#projects p {
+    font-size: 15px;
+}
+
+/* Professional Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav a {
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2878bd;
+    border-bottom: 2px solid #2878bd;
+    padding-bottom: 5px;
+}
+
+.logo {
+    letter-spacing: 1px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .profile-circle {
+        width: 180px;
+        height: 180px;
+        font-size: 48px;
+    }
+
+    section {
+        padding: 45px 7% !important;
+    }
+}
